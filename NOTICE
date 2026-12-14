@@ -1,0 +1,22 @@
+RateX
+Copyright (c) 2026 mohamed-Mma
+https://github.com/mohamed-Mma/RateX
+
+Origin
+------
+RateX began as a fork of "currency-converter" by flight
+(https://github.com/flight/currency-converter). The project was rebuilt for
+RateX with a different stack (JavaScript, plain CSS, Frankfurter API) and a
+new design. The upstream repository did not ship a license file in the archive
+this project started from, and no upstream source code is included in this
+repository. If you are the upstream author and would like additional
+attribution, please open an issue.
+
+Data
+----
+Exchange-rate data is provided by the Frankfurter API (https://frankfurter.dev),
+which publishes reference rates from central banks and other sources. Data is
+informational only and may be delayed or differ from rates offered by banks.
+
+Third-party software and services used by RateX are listed in
+THIRD_PARTY_LICENSES.md.

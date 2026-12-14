@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RateX — Currency Exchange Dashboard</title>
+    <meta name="description" content="RateX: live and historical currency exchange rates with interactive charts. Free, static, and works offline." />
+    <meta name="theme-color" content="#0b0e13" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://api.frankfurter.dev" crossorigin />
+    <link rel="dns-prefetch" href="https://flagcdn.com" />
+    <meta property="og:title" content="RateX — Currency Exchange Dashboard" />
+    <meta property="og:description" content="Live and historical currency exchange rates with interactive charts." />
+    <script>
+      // Apply the saved theme before first paint (no flash). Default: dark.
+      try {
+        var t = JSON.parse(localStorage.getItem('ratex:theme'));
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>RateX needs JavaScript enabled to show exchange rates.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

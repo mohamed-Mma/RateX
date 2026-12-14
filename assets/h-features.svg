@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 80" width="316" height="80" role="img" aria-label="FEATURES">
+  <rect x="14" y="14" width="300" height="58" fill="#000"><animate attributeName="x" values="14;8;14" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="14;8;14" dur="2.4s" repeatCount="indefinite"/></rect>
+  <rect x="4" y="4" width="300" height="58" fill="#FF90E8" stroke="#000" stroke-width="5"/>
+  <text x="24" y="46" font-family="'Arial Black','Segoe UI Black',Impact,Helvetica,Arial,sans-serif" font-size="30" fill="#000">FEATURES</text>
+</svg>

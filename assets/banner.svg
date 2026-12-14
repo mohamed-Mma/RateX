@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="RateX — currency exchange dashboard">
+  <rect width="1200" height="380" fill="#FFF8E7"/>
+  <!-- grid dots -->
+  <pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#000" opacity=".12"/></pattern>
+  <rect width="1200" height="380" fill="url(#d)"/>
+  <!-- main card -->
+  <rect x="64" y="52" width="1000" height="256" rx="0" fill="#000"/>
+  <rect x="48" y="36" width="1000" height="256" fill="#B6F23C" stroke="#000" stroke-width="6"/>
+  <!-- title -->
+  <text x="88" y="168" font-family="'Arial Black','Segoe UI Black',Impact,Helvetica,Arial,sans-serif" font-size="124" fill="#000" letter-spacing="-4">Rate</text>
+  <g>
+    <rect x="474" y="62" width="150" height="132" fill="#000"/>
+    <rect x="462" y="50" width="150" height="132" fill="#FF90E8" stroke="#000" stroke-width="6">
+      <animate attributeName="y" values="50;42;50" dur="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="487" y="162" font-family="'Arial Black','Segoe UI Black',Impact,Helvetica,Arial,sans-serif" font-size="124" fill="#000">X
+      <animate attributeName="y" values="162;154;162" dur="1.8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+  <text x="88" y="226" font-family="'Arial Black','Segoe UI Black',Impact,Helvetica,Arial,sans-serif" font-size="30" fill="#000">LIVE + HISTORICAL EXCHANGE RATES</text>
+  <text x="88" y="266" font-family="'Courier New',monospace" font-weight="700" font-size="22" fill="#000">React · Vite · Recharts · Frankfurter<tspan>
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>_</tspan></text>
+  <!-- spinning exchange arrows sticker -->
+  <g transform="translate(850 164)">
+    <circle r="86" cx="10" cy="10" fill="#000"/>
+    <circle r="86" fill="#FFC900" stroke="#000" stroke-width="6"/>
+    <g fill="none" stroke="#000" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+      <path d="M-40 -18h74M16 -46l28 28-28 28"/>
+      <path d="M40 22h-74M-16 -6l-28 28 28 28"/>
+    </g>
+  </g>
+  <!-- floating coins -->
+  <g stroke="#000" stroke-width="5">
+    <circle cx="1120" cy="90" r="28" fill="#90A8ED"><animate attributeName="cy" values="90;70;90" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1100" cy="190" r="20" fill="#FF90E8"><animate attributeName="cy" values="190;212;190" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="1136" cy="270" r="24" fill="#FFC900"><animate attributeName="cy" values="270;250;270" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="'Arial Black','Segoe UI Black',Impact,Helvetica,Arial,sans-serif" font-size="26" fill="#000" text-anchor="middle">
+    <text x="1120" y="99">$<animate attributeName="y" values="99;79;99" dur="2.2s" repeatCount="indefinite"/></text>
+    <text x="1100" y="198" font-size="20">€<animate attributeName="y" values="198;220;198" dur="1.9s" repeatCount="indefinite"/></text>
+    <text x="1136" y="279" font-size="22">£<animate attributeName="y" values="279;259;279" dur="2.6s" repeatCount="indefinite"/></text>
+  </g>
+  <!-- ticker -->
+  <rect x="0" y="322" width="1200" height="58" fill="#000"/>
+  <g font-family="'Arial Black','Segoe UI Black',Impact,Helvetica,Arial,sans-serif" font-size="22" fill="#B6F23C">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="26s" repeatCount="indefinite"/>
+      <text x="20" y="360">USD/EGP ▲   EUR/USD ▼   GBP/EUR ▲   SAR/EGP ▲   USD/JPY ▼   AED/USD ▲   CHF/EUR ▼   BTC/USD ▲   XAU/USD ▲   </text>
+      <text x="1220" y="360">USD/EGP ▲   EUR/USD ▼   GBP/EUR ▲   SAR/EGP ▲   USD/JPY ▼   AED/USD ▲   CHF/EUR ▼   BTC/USD ▲   XAU/USD ▲   </text>
+    </g>
+  </g>
+</svg>

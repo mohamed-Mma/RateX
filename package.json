@@ -1,0 +1,26 @@
+{
+  "name": "ratex",
+  "private": true,
+  "version": "1.0.0",
+  "description": "RateX - a static currency exchange dashboard built with React, Vite, Recharts and the Frankfurter API.",
+  "type": "module",
+  "license": "MIT",
+  "author": "mohamed-Mma",
+  "homepage": "https://mohamed-mma.github.io/RateX/",
+  "repository": { "type": "git", "url": "git+https://github.com/mohamed-Mma/RateX.git" },
+  "bugs": { "url": "https://github.com/mohamed-Mma/RateX/issues" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
